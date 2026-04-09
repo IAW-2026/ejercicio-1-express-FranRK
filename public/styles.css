@@ -37,7 +37,7 @@ body {
     padding: 48px 32px;
     text-align: center;
     box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-    
+
 }
 
 .title {
@@ -92,7 +92,9 @@ body {
     margin: 0;
     color: var(--muted)
 }
-
+.forms-btn {
+    background: #140ad1;
+}
 .footer {
     text-align: center;
     color: var(--muted);
@@ -100,6 +102,11 @@ body {
     font-size: .9rem
 }
 
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 @media (max-width:480px) {
     .container {
         margin: 20px;

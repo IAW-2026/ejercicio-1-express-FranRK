@@ -38,4 +38,6 @@ app.get('/acerca', (req, res) => {
 app.get('/contacto', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'contacto.html'));
 }); 
-
+app.get('/forms', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'formulario.html'));
+});
